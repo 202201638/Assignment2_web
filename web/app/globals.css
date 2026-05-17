@@ -1,0 +1,38 @@
+:root {
+  --bg: #0d0f12;
+  --pane: #12151a;
+  --border: #2a3140;
+  --text: #c8d0e0;
+  --dim: #6b7280;
+  --accent: #22c55e;
+  --warn: #f59e0b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  background: #0a0c0f;
+  color: var(--text);
+  font-family: ui-monospace, "Cascadia Code", "SF Mono", Menlo, Consolas, monospace;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+#root {
+  background: #0a0c0f;
+  min-height: 100vh;
+}
+
+a {
+  color: var(--accent);
+}
+
+button,
+input {
+  font: inherit;
+}
